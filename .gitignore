@@ -1,0 +1,30 @@
+# Dependências
+/vendor/
+
+# Ambiente
+/.env
+
+# Certificados digitais (nunca versionar)
+/storage/certificates/*.pfx
+/storage/certificates/*.pem
+/storage/certificates/*.p12
+/storage/certificates/*.p8
+/storage/certificates/*.key
+/storage/certificates/*.crt
+
+# Cache e compilados
+/storage/cache/
+.phpunit.cache/
+.phpstan/
+
+# Logs
+*.log
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
